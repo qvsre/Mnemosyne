@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Mnemosyne">
+  <rect x="8" y="8" width="240" height="240" rx="44" fill="#25211f"/>
+  <path d="M49 202V74L95 142 128 91 161 142 207 74V202" fill="none" stroke="#d2b77b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M80 69C80 42 102 25 128 25S176 42 176 69" fill="none" stroke="#804554" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="128" cy="62" r="7" fill="#d2b77b"/>
+</svg>
