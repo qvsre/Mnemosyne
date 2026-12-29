@@ -1,0 +1,3 @@
+# Third-party components
+
+The portable archive contains Mnemosyne source files and relies on independently installed system components rather than bundling them. Python, Tk and SQLite provide the runtime. Libsodium is used for optional encrypted vaults and backups. On supported Linux systems, bubblewrap, prlimit and Poppler's pdftotext are used for optional PDF import. Ollama and models are separately installed, optional services. Consult the licences supplied with each installed component and any model before redistribution. No third-party model or font is included here. Component versions and vulnerabilities have not been audited in this prototype.
